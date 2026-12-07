@@ -1,0 +1,88 @@
+{
+  "ctor": {
+    "kwparams": {},
+    "params": [
+      [
+        "grant",
+        "string"
+      ],
+      [
+        "currency",
+        "string"
+      ],
+      [
+        "source_url",
+        "string"
+      ],
+      [
+        "total_minor",
+        "int"
+      ],
+      [
+        "caps_json",
+        "string"
+      ]
+    ]
+  },
+  "methods": {
+    "cancel_round": {
+      "kwparams": {},
+      "params": [
+        [
+          "expected_revision",
+          "int"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "null"
+    },
+    "get_policy": {
+      "kwparams": {},
+      "params": [],
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_report": {
+      "kwparams": {},
+      "params": [
+        [
+          "revision",
+          "int"
+        ]
+      ],
+      "readonly": true,
+      "ret": "string"
+    },
+    "get_state": {
+      "kwparams": {},
+      "params": [],
+      "readonly": true,
+      "ret": "string"
+    },
+    "open_next": {
+      "kwparams": {},
+      "params": [
+        [
+          "expected_revision",
+          "int"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "null"
+    },
+    "review": {
+      "kwparams": {},
+      "params": [
+        [
+          "expected_revision",
+          "int"
+        ]
+      ],
+      "payable": false,
+      "readonly": false,
+      "ret": "null"
+    }
+  }
+}

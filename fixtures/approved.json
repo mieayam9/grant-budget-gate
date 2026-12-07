@@ -1,0 +1,19 @@
+{
+  "schema": "grant-budget-gate/v1",
+  "grant": "demo",
+  "currency": "USD",
+  "revision": 2,
+  "status": "submitted",
+  "lines": [
+    {
+      "id": "lab",
+      "category": "equipment",
+      "minor": 250
+    },
+    {
+      "id": "visit",
+      "category": "travel",
+      "minor": 350
+    }
+  ]
+}
